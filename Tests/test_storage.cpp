@@ -1,4 +1,5 @@
 #include <catch2/catch_test_macros.hpp>
+#include <catch2/catch_approx.hpp>
 #include "io/CsvStorage.h"
 #include <cstdio>
 
@@ -15,7 +16,7 @@ TEST_CASE("CsvStorage save and load round-trip", "[storage]") {
     Ledger loaded = storage.load(path);
 
     REQUIRE(loaded.all().size() == ledger.all().size());
-    REQUIRE(loaded.balance() == Approx(ledger.balance()));
+    REQUIRE(loaded.balance() == Catch::Approx(ledger.balance()));
 
     REQUIRE(loaded.all()[1].description() == "groceries;milk");
     REQUIRE(loaded.all()[2].description() == "coffee \"bar\"");

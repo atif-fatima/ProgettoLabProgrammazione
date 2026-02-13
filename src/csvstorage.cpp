@@ -14,7 +14,6 @@ TransactionType CsvStorage::typeFromString(const std::string& s) {
 }
 
 std::string CsvStorage::escapeField(const std::string& s) {
-    // Se contiene ';' o '"' o newline -> mettiamo tra virgolette e raddoppiamo le virgolette interne
     bool needQuotes = false;
     for (char c : s) {
         if (c == ';' || c == '"' || c == '\n' || c == '\r') { needQuotes = true; break; }
@@ -39,7 +38,6 @@ std::vector<std::string> CsvStorage::splitCsvLine(const std::string& line) {
         char c = line[i];
         if (inQuotes) {
             if (c == '"') {
-                // "" -> una virgoletta
                 if (i + 1 < line.size() && line[i + 1] == '"') {
                     cur += '"';
                     i++;
@@ -86,7 +84,6 @@ Ledger CsvStorage::load(const std::string& path) const {
     Ledger ledger;
     std::string line;
 
-    // header (prima riga)
     if (!std::getline(in, line)) return ledger;
 
     int lineNo = 1;

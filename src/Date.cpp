@@ -1,4 +1,4 @@
-#include "Date.h"
+#include "model/Date.h"
 #include <stdexcept>
 #include <sstream>
 #include <iomanip>
@@ -28,7 +28,6 @@ bool Date::isValid(int y, int m, int d) {
 }
 
 Date Date::fromString(const std::string& s) {
-    // atteso: YYYY-MM-DD
     if (s.size() != 10 || s[4] != '-' || s[7] != '-') {
         throw std::invalid_argument("Date must be YYYY-MM-DD");
     }

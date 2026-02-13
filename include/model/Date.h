@@ -7,7 +7,7 @@ public:
     Date() = default;
     Date(int y, int m, int d);
 
-    static Date fromString(const std::string& s); // può lanciare std::invalid_argument
+    static Date fromString(const std::string& s);
     std::string toString() const;
 
     int year() const { return y_; }

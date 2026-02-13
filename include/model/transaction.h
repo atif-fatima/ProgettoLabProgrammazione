@@ -15,7 +15,7 @@ public:
     double amount() const { return amount_; }
     const std::string& description() const { return description_; }
 
-    double signedAmount() const; // IN => +amount, OUT => -amount
+    double signedAmount() const;
 
 private:
     int id_{0};
