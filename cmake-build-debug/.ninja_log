@@ -120,3 +120,11 @@
 26	387	7927287888522721	_deps/catch2-build/src/libCatch2Maind.a	6679f0442ee62e8
 19	2169	7927287888451426	CMakeFiles/bank_tests.dir/Tests/test_storage.cpp.obj	77a14622cba8bcc5
 2170	13157	7927287909959449	bank_tests.exe	4055b9b29171a6df
+19	1498	7927295792503047	CMakeFiles/bank_app.dir/src/Date.cpp.obj	c6c2cd4e9b4fa9ed
+11	1525	7927295792414148	CMakeFiles/bank_app.dir/src/main.cpp.obj	99634ee14e890105
+33	1574	7927295792632100	CMakeFiles/bank_app.dir/src/Ledger.cpp.obj	b5b2ef3eea4240b9
+1499	2155	7927295807304244	CMakeFiles/bank_app.dir/src/Transaction.cpp.obj	71b18437b62d8894
+1525	2660	7927295807564211	CMakeFiles/bank_app.dir/src/csvstorage.cpp.obj	c61a2d32d0035e9f
+2660	3006	7927295818904255	bank_app.exe	93cc7e2fb0d6def0
+90	2757	7927708432784232	CMakeFiles/bank_tests.dir/src/Date.cpp.obj	7ee0fdb26cc48cc
+2759	8507	7927708459466264	bank_tests.exe	4055b9b29171a6df

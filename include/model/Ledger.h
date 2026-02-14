@@ -17,7 +17,6 @@ public:
     std::vector<Transaction> filterByType(TransactionType type) const;
     std::vector<Transaction> filterByDateRange(const Date& from, const Date& to) const;
 
-    // usato dallo storage quando carica da file
     void clear();
     void addLoaded(const Transaction& t);
     int nextId() const { return nextId_; }
