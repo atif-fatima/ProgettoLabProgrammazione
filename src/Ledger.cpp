@@ -14,6 +14,7 @@ bool Ledger::removeById(int id) {
     txs_.erase(std::remove_if(txs_.begin(), txs_.end(),
                              [id](const Transaction& t) { return t.id() == id; }),
               txs_.end());
+    return txs_.size() != oldSize;
 }
 
 std::optional<Transaction> Ledger::findById(int id) const {
